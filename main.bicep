@@ -40,3 +40,17 @@ resource storageAccount 'Microsoft.Storage/storageAccounts@2023-05-01' = {
     }
   }
 }
+
+
+{
+  resources: [
+    storageAccount
+  ]
+  vms: []
+  networks: []
+  firewalls: []
+  group: {
+    name: resourceGroup().name
+    location: location
+  }
+}
